@@ -17,6 +17,12 @@ Histórico do que está implementado e estável. Nunca apagar; só acrescentar.
   tentativa v3.1.0, feita antes sobre uma base desatualizada e que ficou só no histórico do branch. Testes em `tests/` (e2e +
   validador `icalendar`). Testado só no Chromium; não em iPhone.
 - **2026-11-27 · v5.1.0 publicada**: `main` avançado para `cd5d104` (com autorização do dono) e GitHub Pages servindo build 510.
+- **2026-12-02 · Agente `gerente-de-projetos`** (`.claude/agents/`): o mesmo arquivo em todos os projetos, chamado no
+  início e no fim de cada sessão pelo `CLAUDE.md`; confere Regras Absolutas, atualiza `docs/state.md` e `docs/roadmap.md`,
+  revisa todos os projetos (inclusive a versão no ar) e cria projetos novos no mesmo formato. Revisão semanal por tarefa agendada.
+- **2026-12-02 · Equipe do gerente** (`.claude/agents/`): `pesquisador-de-mercado`, `analista-de-conteudo-viral`,
+  `analista-de-investimentos`, `estrategista-de-negocios`, `desenvolvedor`, `revisor-de-qualidade`, com política de
+  autonomia (o que fazem sozinhos e o que pede confirmação). Radar do dia por tarefa agendada às 4h52 (Brasília).
 
 ## Em andamento
 - Nada.

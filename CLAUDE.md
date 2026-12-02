@@ -39,7 +39,9 @@ Lema do manifesto: "Organize. Priorize. Realize."
 - Texto da interface em português do Brasil; alvos de toque de 44 px; respeitar `prefers-reduced-motion` e o modo calmo
 
 ## Fluxo de Trabalho
-1. Leia `docs/state.md` antes de qualquer ação
+1. Leia `docs/state.md` antes de qualquer ação; no início de toda sessão, chame o agente `gerente-de-projetos`
+   (`.claude/agents/`) para conferir onde parou e se o branch publicado mudou
 2. Ao concluir uma task, mova-a para `## Consolidado` em `docs/roadmap.md`
-3. Ao encerrar a sessão, sobrescreva `docs/state.md` com o checkpoint
+3. Ao encerrar a sessão, sobrescreva `docs/state.md` com o checkpoint; antes de entregar e ao encerrar, chame o
+   `gerente-de-projetos` para conferir as Regras Absolutas e atualizar `docs/state.md` e `docs/roadmap.md`
 4. Ao entregar, liste os arquivos exatos que o dono precisa subir (ex.: `index.html`, `sw.js`)
