@@ -1,6 +1,7 @@
 # Estado da Sessão
 
-**Última atualização:** 2026-12-02
+**Última atualização:** 2026-12-07 (revisão semanal: no ar 5.1.0 · build 510, igual ao `main`; o branch de trabalho tem 1
+commit só de documentação — linha do TrendPro no gerente — esperando PR com OK do dono)
 
 ## Task em Andamento
 Nenhuma. Em 2026-12-02 foi criado o agente `gerente-de-projetos` (`.claude/agents/`, chamado pelo Fluxo de
